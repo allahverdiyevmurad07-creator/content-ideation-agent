@@ -1,0 +1,10 @@
+.env
+src/.env
+data/
+src/data/
+__pycache__/
+*.log
+token*.json
+credentials*.json
+venv/
+.DS_Store
